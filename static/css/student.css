@@ -1,0 +1,142 @@
+/* Student Portal Specific Styles */
+.next-action-card {
+  background: linear-gradient(125deg, #1e3a8a 0%, #1e40af 100%);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.next-action-card h3 { color: #fff; font-size: 1.15rem; }
+.next-action-card p { color: #dbeafe; font-size: 0.88rem; margin-top: 4px; }
+
+.phase-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+.phase-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-canvas);
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+}
+
+.task-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.task-row:last-child { border-bottom: none; }
+
+/* Timed Assessment Runner */
+.runner-bar {
+  position: sticky;
+  top: var(--topbar-height);
+  z-index: 20;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3) var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-sm);
+}
+
+.timer-pill {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-md);
+  background: var(--color-brand-soft);
+  color: var(--color-brand);
+}
+
+.timer-pill.urgent {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+  gap: 6px;
+}
+
+.palette-btn {
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  font-weight: 600;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.palette-btn.answered { background: var(--color-success-bg); border-color: var(--color-success-border); color: var(--color-success); }
+.palette-btn.current { background: var(--color-brand); border-color: var(--color-brand); color: #fff; }
+
+.option-label {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: 0.72rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.option-label:hover { background: var(--color-canvas); border-color: var(--color-brand-border); }
+.option-label.selected { background: var(--color-brand-soft); border-color: var(--color-brand); }
+
+/* Interview Chat */
+.interview-bubble {
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.interview-bubble.interviewer {
+  background: var(--color-brand-soft);
+  border-color: var(--color-brand-border);
+}
+
+.interview-bubble.student {
+  background: var(--color-surface-alt);
+}
+
+.role-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  background: var(--color-surface);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.role-card.selected {
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 2px rgba(30, 64, 175, 0.14);
+}

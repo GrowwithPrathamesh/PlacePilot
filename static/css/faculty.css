@@ -1,0 +1,13 @@
+/* Faculty Portal Specific Styles */
+.batch-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--color-brand-border);
+  background: var(--color-brand-soft);
+  color: var(--color-brand);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.86rem;
+}

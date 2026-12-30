@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — PlacePilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/main.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon.png" />
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1e40af" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <script src="/js/animations.js" defer></script>
+</head>
+<body>
+  <div class="auth-page">
+    <section class="auth-hero">
+      <div class="flex items-center gap-3">
+        <img class="brand-logo" src="/img/logo.png" alt="PlacePilot logo" width="44" height="44" />
+        <div>
+          <strong style="font-family:var(--font-display);font-size:1.15rem;color:#fff;">PlacePilot</strong>
+          <div class="text-xs" style="color:#bfdbfe;">Training &amp; Placement Support System</div>
+        </div>
+      </div>
+      <div>
+        <h1>Prepare with clarity. Place with confidence.</h1>
+        <p class="mt-3">Explainable skill-gap analysis, personalized roadmaps, rubric-scored mock interviews, and rule-based eligibility checks — with students always owning their data.</p>
+        <div class="auth-feature-list">
+          <div class="auth-feature">
+            <i data-lucide="bar-chart-3" style="color:#93c5fd;margin-top:2px;"></i>
+            <div><strong>Evidence-Based Skill Gaps</strong><span>Assessed scores take precedence over self-ratings.</span></div>
+          </div>
+          <div class="auth-feature">
+            <i data-lucide="shield-check" style="color:#93c5fd;margin-top:2px;"></i>
+            <div><strong>Deterministic Eligibility Rules</strong><span>Pure backend rule engine checks CGPA, backlogs, diploma &amp; aliases.</span></div>
+          </div>
+          <div class="auth-feature">
+            <i data-lucide="lock" style="color:#93c5fd;margin-top:2px;"></i>
+            <div><strong>Student Privacy Controls</strong><span>8 granular sharing toggles default OFF except basic profile.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="text-xs" style="color:#93c5fd;">PlacePilot v2.0 · Session-authenticated &amp; CSRF-protected</div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <h2>Sign in to PlacePilot</h2>
+        <p class="text-sm text-muted mt-1 mb-6">Enter your college email and password to continue.</p>
+        <div id="login-alert" class="mb-4 hidden"></div>
+        <form id="login-form" novalidate>
+          <div class="form-group mb-4">
+            <label class="form-label" for="email">Email address</label>
+            <input class="form-control" id="email" name="email" type="email" autocomplete="email" placeholder="you@college.edu" required />
+          </div>
+          <div class="form-group mb-3">
+            <div class="flex items-center justify-between">
+              <label class="form-label" for="password">Password</label>
+              <a href="/forgot-password" class="text-xs">Forgot password?</a>
+            </div>
+            <input class="form-control" id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg w-full mt-3" id="login-submit">Sign in</button>
+        </form>
+        <div class="auth-footer-link">
+          New student, faculty, or TPO? <a href="/register" class="fw-600">Create an account</a>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script type="module" src="/js/auth/login.js"></script>
+</body>
+</html>

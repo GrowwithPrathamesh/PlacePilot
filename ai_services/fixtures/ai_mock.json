@@ -1,0 +1,117 @@
+{
+  "resume_analysis": {
+    "education": [
+      {
+        "degree": "B.Tech in Computer Science and Engineering",
+        "institute": "Sample Institute of Technology",
+        "year": "2027",
+        "score": "8.2 CGPA"
+      }
+    ],
+    "technical_skills": ["Java", "Python", "SQL and DBMS", "DSA", "OOP", "Git"],
+    "projects": [
+      {
+        "name": "Placement Tracker API",
+        "summary": "REST API for student records, eligibility checks, and practice test history.",
+        "technologies": ["Python", "Django", "SQLite"]
+      }
+    ],
+    "certifications": ["Cloud Foundations Certificate"],
+    "strengths": [
+      "Strong core backend skill coverage aligned with placement roles.",
+      "Clear project listing with concrete technology stack."
+    ],
+    "missing_information": [
+      "Add quantified impact metrics (latency, users, or accuracy) to project bullets."
+    ],
+    "suggestions": [
+      "Highlight DSA problem-solving volume and complexity analysis.",
+      "Include a verified GitHub repository link next to each project."
+    ],
+    "role_relevance_score": 78
+  },
+  "interview_question": {
+    "question": "How does a HashMap handle collisions internally, and what happens to lookup time in the worst case?",
+    "category": "Data Structures",
+    "expected_concepts": ["hash function", "buckets", "chaining", "treeification", "O(1) average vs O(n)/O(log n)"],
+    "is_follow_up": false
+  },
+  "interview_eval": {
+    "components": {
+      "correctness": 80,
+      "relevance": 75,
+      "clarity": 70,
+      "completeness": 60
+    },
+    "strengths": ["Clear explanation of hashing basics.", "Mentioned collision handling."],
+    "weaknesses": ["Discuss load factor and resizing thresholds for completeness."],
+    "feedback": "Solid technical foundation. Expand on worst-case behavior and when rehashing triggers.",
+    "suggested_answer": "A HashMap computes a hash to pick a bucket, resolves collisions via chaining (or balanced trees in Java 8+), and resizes when size exceeds capacity * load factor (0.75).",
+    "ask_follow_up": false,
+    "follow_up_question": ""
+  },
+  "project_questions": {
+    "summary": "Clean modular web application organized into clear API, business logic, and persistence layers.",
+    "architecture": "Layered monolith separating request validation, pure domain services, and ORM models.",
+    "technologies": ["Python", "JavaScript", "SQL"],
+    "questions": [
+      {
+        "text": "Explain how request routing and authentication are enforced in app.py.",
+        "category": "AUTH",
+        "difficulty": "MEDIUM",
+        "expected_concepts": ["session verification", "role check", "CSRF protection"],
+        "source_file": "app.py"
+      },
+      {
+        "text": "Describe the key database relationships defined in models.py.",
+        "category": "DATABASE",
+        "difficulty": "MEDIUM",
+        "expected_concepts": ["foreign keys", "indexes", "constraints"],
+        "source_file": "models.py"
+      },
+      {
+        "text": "How does services.py keep business calculations testable and decoupled from HTTP views?",
+        "category": "ARCHITECTURE",
+        "difficulty": "EASY",
+        "expected_concepts": ["separation of concerns", "pure functions", "unit tests"],
+        "source_file": "services.py"
+      },
+      {
+        "text": "What input validation or rate limiting safeguard protects routes.py?",
+        "category": "SECURITY",
+        "difficulty": "HARD",
+        "expected_concepts": ["validation", "throttling", "authorization"],
+        "source_file": "routes.py"
+      },
+      {
+        "text": "Which module did you implement personally, and what edge case required careful handling?",
+        "category": "CONTRIBUTION",
+        "difficulty": "EASY",
+        "expected_concepts": ["ownership", "edge case", "trade-offs"],
+        "source_file": "README.md"
+      }
+    ]
+  },
+  "project_eval": {
+    "documentation_score": 78,
+    "architecture_score": 80,
+    "code_quality_score": 76,
+    "technology_score": 79,
+    "answer_scores": [
+      {"question_id": 1, "score": 78, "feedback": "Accurate explanation of auth flow."}
+    ],
+    "strengths": ["Clear separation of layers.", "Grounded technical answers."],
+    "weaknesses": ["Add automated integration tests for edge cases."],
+    "feedback": "Good engineering structure and clear explanation of your design choices."
+  },
+  "short_answer": {
+    "score_ratio": 0.75,
+    "feedback": "Sound reasoning with minor missing edge-case details. Code was not executed."
+  },
+  "roadmap_text": {
+    "descriptions": {
+      "DSA": "Practice linear patterns, trees, and timed graph drills to improve interview speed.",
+      "SQL and DBMS": "Master joins, indexing, normalization, and transaction isolation levels."
+    }
+  }
+}

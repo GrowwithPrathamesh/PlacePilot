@@ -1,0 +1,49 @@
+/* TPO Portal Specific Styles */
+.funnel-row {
+  display: grid;
+  grid-template-columns: 150px 1fr 120px;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0.45rem 0;
+}
+
+.funnel-bar-track {
+  height: 28px;
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.funnel-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-brand), #3b82f6);
+  display: flex;
+  align-items: center;
+  padding: 0 0.6rem;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+}
+
+.funnel-bar-fill.bottleneck {
+  background: linear-gradient(90deg, var(--color-accent), #f59e0b);
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.filter-bar .form-control {
+  width: auto;
+  min-width: 170px;
+}
+
+@media (max-width: 640px) {
+  .funnel-row {
+    grid-template-columns: 1fr;
+  }
+}
