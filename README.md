@@ -319,8 +319,6 @@ The production version uses Django with Supabase PostgreSQL and is configured fo
 | Project | PlacePilot – AI Placement Coach |
 | Category | AI / EdTech / Career Development |
 | Project Type | Training & Placement Support Platform |
-| Hackathon | PRPCEM Hackathon 27 |
-| Problem Statement | PS-03 |
 | Team | Team Vectra |
 | Version | Local Development – SQLite |
 
