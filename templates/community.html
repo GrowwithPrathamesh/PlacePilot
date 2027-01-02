@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community | PlacePilot</title>
+    <link rel="stylesheet" href="/css/community.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="/" class="brand">
+        <img src="/img/logo.png" alt="PlacePilot">
+        <span>PlacePilot</span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="#discover" class="nav-link active">Discover People</a>
+        <a href="#opportunities" class="nav-link">Opportunities</a>
+        <a href="#discussions" class="nav-link">Discussions</a>
+    </nav>
+
+    <div class="top-actions">
+        <button class="icon-button" aria-label="Notifications">♧</button>
+        <a href="/student/profile" class="profile-mini">R</a>
+    </div>
+</header>
+
+<main class="page-container">
+
+    <section class="welcome">
+        <div>
+            <span class="eyebrow">PLACEPILOT COMMUNITY</span>
+            <h1>Grow together. <span>Go further.</span></h1>
+            <p>
+                Connect with ambitious students, discover opportunities
+                and build meaningful professional relationships.
+            </p>
+        </div>
+        <div class="welcome-icon">✦</div>
+    </section>
+
+    <div class="community-layout">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="profile-card">
+                <div class="profile-cover"></div>
+                <div class="avatar">R</div>
+                <h3>Welcome, Student!</h3>
+                <p class="muted">Your community journey starts here.</p>
+                <div class="profile-divider"></div>
+                <div class="profile-stat">
+                    <span>Connections</span>
+                    <strong>0</strong>
+                </div>
+                <div class="profile-stat">
+                    <span>Profile visibility</span>
+                    <strong class="visible-status">Private</strong>
+                </div>
+                <a href="/student/profile" class="profile-link">View profile →</a>
+            </div>
+
+            <div class="side-card">
+                <h3>Explore Community</h3>
+                <a href="#discover" class="side-link selected">
+                    <span>⌕</span> Discover people
+                </a>
+                <a href="#opportunities" class="side-link">
+                    <span>✧</span> Opportunities
+                </a>
+                <a href="#discussions" class="side-link">
+                    <span>☷</span> Discussions
+                </a>
+            </div>
+
+            <div class="side-card community-note">
+                <div class="note-icon">✦</div>
+                <h3>Your growth matters.</h3>
+                <p>
+                    Learn from others, exchange ideas and take
+                    the next step in your placement journey.
+                </p>
+            </div>
+
+        </aside>
+
+        <!-- RIGHT CONTENT -->
+        <section class="main-content">
+
+            <section class="content-card" id="discover">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">MAKE CONNECTIONS</span>
+                        <h2>Discover People</h2>
+                        <p>Find people who share your interests and ambitions.</p>
+                    </div>
+                    <span class="heading-icon">♧</span>
+                </div>
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search"
+                           id="peopleSearch"
+                           placeholder="Search by name, skill or interest...">
+                </div>
+
+                <div class="filter-row">
+                    <button class="filter active" data-filter="all">Everyone</button>
+                    <button class="filter" data-filter="student">Students</button>
+                    <button class="filter" data-filter="tpo">TPO</button>
+                </div>
+
+                <div id="peopleLoading" class="people-message" hidden>
+                     Loading community members...
+                </div>
+
+                <div id="peopleError" class="people-message" hidden></div>
+
+                <div class="people-grid" id="peopleGrid"></div>
+
+                <div class="empty-state" id="peopleEmpty" hidden>
+                <div class="empty-icon">♧</div>
+                <h3>No members found</h3>
+                <p>Try another search or select a different filter.</p>
+                </div>
+
+                <div class="empty-state" id="peopleEmpty">
+                    <div class="empty-icon">♧</div>
+                    <h3>Your network starts here</h3>
+                    <p>
+                        People from your PlacePilot community will appear here
+                        when member discovery is connected.
+                    </p>
+                </div>
+            </section>
+
+            <section class="content-card" id="opportunities">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">TAKE THE NEXT STEP</span>
+                        <h2>Opportunities</h2>
+                        <p>Explore opportunities shared within the community.</p>
+                    </div>
+                    <span class="heading-icon">✧</span>
+                </div>
+
+                <div class="opportunity-placeholder">
+                    <div class="opportunity-icon">↗</div>
+                    <div>
+                        <h3>New opportunities are on the way</h3>
+                        <p>
+                            Internships, workshops, placement drives and
+                            career-building events will be showcased here.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-card" id="discussions">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">SHARE KNOWLEDGE</span>
+                        <h2>Discussions</h2>
+                        <p>Exchange ideas and learn from the community.</p>
+                    </div>
+                    <span class="heading-icon">☷</span>
+                </div>
+
+                <div class="discussion-grid">
+                    <div class="discussion-tile">
+                        <div class="tile-icon">⌘</div>
+                        <h3>Technical discussions</h3>
+                        <p>Talk about programming, technology and new skills.</p>
+                    </div>
+                    <div class="discussion-tile">
+                        <div class="tile-icon">◎</div>
+                        <h3>Placement preparation</h3>
+                        <p>Exchange interview experiences and preparation tips.</p>
+                    </div>
+                    <div class="discussion-tile">
+                        <div class="tile-icon">✦</div>
+                        <h3>Career conversations</h3>
+                        <p>Discuss career paths, industry trends and learning.</p>
+                    </div>
+                    <div class="discussion-tile">
+                        <div class="tile-icon">◇</div>
+                        <h3>General discussions</h3>
+                        <p>Connect, ask questions and share your thoughts.</p>
+                    </div>
+                </div>
+            </section>
+
+        </section>
+    </div>
+
+    <footer class="footer">
+        <span>© 2027 PlacePilot Community</span>
+        <span>Learn · Connect · Grow</span>
+    </footer>
+
+</main>
+
+<script type="module" src="/js/community/community.js"></script>
+</body>
+</html>

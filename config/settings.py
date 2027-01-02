@@ -78,6 +78,7 @@ INSTALLED_APPS = [
     "apps.readiness",
     "apps.privacy",
     "apps.training",
+    "apps.community",
     "apps.projects",
 ]
 

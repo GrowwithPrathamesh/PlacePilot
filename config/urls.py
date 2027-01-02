@@ -24,13 +24,17 @@ urlpatterns = [
     path("api/v1/privacy/", include("apps.privacy.urls")),
     path("api/v1/tpo/", include("apps.training.tpo_urls")),
     path("api/v1/faculty/", include("apps.training.faculty_urls")),
+    path("api/v1/community/", include("apps.community.urls")),
     # css/js served from static/, HTML pages from templates/
     re_path(r"^(?P<folder>css|js|img|assets)/(?P<asset_path>.+)$", frontend_views.serve_asset),
     # Frontend HTML pages (friendly URLs + direct /pages/*.html)
     path("favicon.ico", frontend_views.serve_favicon),
     path("healthz", frontend_views.health),
     path("", frontend_views.serve_root, name="frontend-root"),
+    # path("community/", frontend_views.serve_page, {"route_key": "community"}, name="community"),
+
     re_path(r"^(?P<route_key>login|register|forgot-password|pending)/?$", frontend_views.serve_page),
+    re_path(r"^(?P<route_key>community)/?$", frontend_views.serve_page),
     re_path(r"^(?P<route_key>student/[a-z0-9\-]+)/?$", frontend_views.serve_page),
     re_path(r"^(?P<route_key>tpo/[a-z0-9\-]+)/?$", frontend_views.serve_page),
     re_path(r"^(?P<route_key>faculty/[a-z0-9\-]+)/?$", frontend_views.serve_page),

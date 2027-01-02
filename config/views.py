@@ -17,6 +17,8 @@ PAGE_ROUTES = {
     "register": "auth/register.html",
     "forgot-password": "auth/forgot-password.html",
     "pending": "auth/pending.html",
+        # Community
+    "community": "community.html",
     # Student (14)
     "student/dashboard": "student/dashboard.html",
     "student/profile": "student/profile.html",
